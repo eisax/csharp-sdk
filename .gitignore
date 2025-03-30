@@ -44,7 +44,6 @@ project.fragment.lock.json
 artifacts/
 
 # VS Code files
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -73,3 +72,5 @@ _NCrunch_*
 nCrunchTemp_*
 
 *.orig
+config.bat
+node_modules
